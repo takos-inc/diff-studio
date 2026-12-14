@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "diff-studio",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": [
+    "developer",
+    "diff",
+    "git",
+    "patch",
+    "utilities"
+  ],
+  "suggestedName": "diff-studio",
+  "name": {
+    "ja": "Diff Studio",
+    "en": "Diff Studio"
+  },
+  "description": {
+    "ja": "2つのテキストのリアルタイム比較と、git diff / .patch ファイルの複数ファイル差分表示をブラウザ内で完結できる高機能 Diff ビューアです。Side-by-Side / Unified 切替やダーク・ライトテーマに対応します。",
+    "en": "A rich offline side-by-side and unified diff viewer powered by diff2html and jsdiff, supporting live text-vs-text comparison and multi-file git diff / .patch inspection with dark and light themes."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "icon.svg"
+}
